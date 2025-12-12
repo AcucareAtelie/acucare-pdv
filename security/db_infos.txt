@@ -1,0 +1,2 @@
+DB_URL: https://gmrlmzdvkwhnigdlksls.supabase.co
+Anon: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImdtcmxtemR2a3dobmlnZGxrc2xzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjU1NTQ2NTksImV4cCI6MjA4MTEzMDY1OX0.alsre-SUjY-8w5pnssC-aPeCrYnJvGZS4Xv5faX2iLo
